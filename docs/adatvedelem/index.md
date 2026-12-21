@@ -6,7 +6,7 @@ lang: hu
 
 # AutoPark – Adatvédelmi tájékoztató
 
-Hatályos: 2026. december 13. · Verzió: 1.0 (tesztidőszak)
+Hatályos: 2026. december 21. · Verzió: 1.1 (tesztidőszak)
 
 ### 1. Röviden
 
@@ -21,13 +21,14 @@ Markó Ignác magánszemély, az AutoPark fejlesztője (a továbbiakban: **mi**)
 
 ### 3. Adatok, amelyek csak a telefonodon maradnak
 
-Ezeket az app a telefonodon kezeli, a mi szerverünkre vagy hozzánk nem kerülnek. Ezek tekintetében nem vagyunk adatkezelők, de átláthatóság miatt felsoroljuk őket.
+Ezeket az app a telefonodon kezeli. Hozzánk csak akkor kerül belőlük, ha naplót küldesz, vagy tesztelőként hozzájárulsz a feltöltéséhez (4. pont). Ezek tekintetében nem vagyunk adatkezelők, de átláthatóság miatt felsoroljuk őket.
 
 | Adat | Mire kell | Engedély |
 |---|---|---|
 | Pontos helyadat, háttérben is | a parkolás helyének és zónájának megállapítása, a visszaszállás és (ha bekapcsolod) a díjköteles út felismerése | Helyadat: „Mindig” / „Always” |
 | Mozgás és fizikai aktivitás (autózás, gyaloglás, állás) | a kiszállás és a visszaszállás felismerése | Fizikai aktivitás / Mozgás és fitnesz |
 | Bluetooth-kapcsolat az autóval, az autó Bluetooth-neve és -azonosítója; Android Auto- vagy CarPlay-kapcsolat állapota | annak felismerése, hogy beültél-e a saját autódba vagy kiszálltál-e | Közeli eszközök / Bluetooth |
+| Wi-Fi-hálózat neve (iPhone) | az autó vezeték nélküli CarPlay-hálózatának felismerése visszaszálláskor | Helyadat |
 | Rendszám, autó neve, választott parkolási szolgáltató, parkolóapp | a javaslat előre kitöltése | – |
 | Otthoni és egyéb kizárt helyek, mentességek, felvett útdíjmatricák | hogy ott ne javasoljon parkolást, illetve ne jelezzen feleslegesen | – |
 | Parkolási és útelőzmények, eseménynapló | az Előzmények képernyő, a lejárati emlékeztetők és a hibakeresés | – |
@@ -44,15 +45,15 @@ Ezeket az app a telefonodon kezeli, a mi szerverünkre vagy hozzánk nem kerüln
 - **Mikor:** csak ha a Napló küldése gombot megnyomod, és a küldést jóváhagyod.
 - **Mit tartalmaz:** az app eseménynaplóját: időpontok, felismert események, zónakódok, helyadat (pontos koordinátákkal), az autó azonosítói (Bluetooth-név és -azonosító, rendszám), a telefon típusa, operációsrendszer- és appverzió.
 - **Cél:** hibák feltárása és javítása.
-- **Hova kerül:** egy kizárólag általunk elérhető, privát tárhelyre (GitHub), egy továbbító szerveren (Cloudflare) keresztül, lásd 5. pont.
+- **Hova kerül:** iPhone-on a megosztási ablakban te választod ki, hogyan küldöd el nekünk (pl. e-mailben). Androidon egy kizárólag általunk elérhető, privát tárhelyre (GitHub), egy továbbító szerveren (Cloudflare) keresztül, lásd 5. pont.
 - **Jogalap:** a hozzájárulásod (GDPR 6. cikk (1) a) pont), amelyet a küldéssel adsz meg.
 - **Tárolás:** 90 napig, utána töröljük. Korábbi törlést e-mailben kérhetsz.
 
 #### 4.2. Tesztelői változat: automatikus naplófeltöltés (DIAG mód)
 
-Csak a meghívott tesztelőknek kiadott fejlesztői változatban (pl. TestFlight belső teszt).
-- **Mikor:** csak ha a külön hozzájárulási ablakban engedélyezted; a Beállításokban bármikor kikapcsolhatod, ami a további feltöltést megállítja.
-- **Mit tartalmaz:** részletesebb eseménynaplót, beleértve a pontos helyadatot is, mert a felismerés hangolásához erre van szükség.
+Csak a meghívott tesztelőknek kiadott fejlesztői változatban (pl. TestFlight).
+- **Mikor:** csak ha a külön hozzájárulási ablakban engedélyezted; a Beállításokban bármikor kikapcsolhatod, ami a további feltöltést megállítja, és a még fel nem töltött naplót törli.
+- **Mit tartalmaz:** részletesebb eseménynaplót, beleértve a pontos helyadatot, a rendszámot, valamint az autó Bluetooth- és a Wi-Fi-hálózat nevét is, mert a felismerés hangolásához erre van szükség.
 - **Hova kerül:** egy kizárólag általunk elérhető, privát tárhelyre (GitHub, lásd 5. pont), telepítésenként külön mappába.
 - **Jogalap:** hozzájárulás (GDPR 6. cikk (1) a) pont).
 - **Tárolás:** a tesztidőszak végéig, utána legfeljebb 30 napig.
