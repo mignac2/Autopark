@@ -5,6 +5,10 @@
    {
     "build": "263570851",
     "from": "2026-12-23T12:55:27Z"
+   },
+   {
+    "build": "263571338",
+    "from": "2026-12-23T14:14:20Z"
    }
   ],
   "Tesztelők": [
@@ -14,5 +18,16 @@
    }
   ]
  },
- "notes": {}
+ "notes": {
+  "263571338": {
+   "changes": [
+    "A Kezdőlapon kártya jelzi, ha új verzió érhető el, és azt is kiírja, mi változott.",
+    "Ha egy javaslatra nem reagáltál, az Előzményekben utólag megmondhatod, hogy parkolóház volt. Ott többé nem kérdez."
+   ],
+   "test": [
+    "Frissítés után megmaradt-e minden beállításod (rendszám, szolgáltató, kiszállás felismerése).",
+    "Hagyj egy javaslatot válasz nélkül, majd 6 perc után nézd meg: Előzmények, „Nem indultak is”. Megjelent a parkolóház-kérdés?"
+   ]
+  }
+ }
 }
