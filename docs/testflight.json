@@ -9,6 +9,10 @@
    {
     "build": "263571338",
     "from": "2026-12-23T14:14:20Z"
+   },
+   {
+    "build": "263571541",
+    "from": "2026-12-23T16:01:32Z"
    }
   ],
   "Tesztelők": [
@@ -27,6 +31,18 @@
    "test": [
     "Frissítés után megmaradt-e minden beállításod (rendszám, szolgáltató, kiszállás felismerése).",
     "Hagyj egy javaslatot válasz nélkül, majd 6 perc után nézd meg: Előzmények, „Nem indultak is”. Megjelent a parkolóház-kérdés?"
+   ]
+  },
+  "263571541": {
+   "changes": [
+    "A Kezdőlapon kártya jelzi, ha új verzió érhető el, és azt is kiírja, mi változott.",
+    "Ha egy javaslatra nem reagáltál, az Előzményekben utólag megmondhatod, hogy parkolóház volt. Ott többé nem kérdez.",
+    "Parancs-útmutató iOS-verzió szerint, rajzzal; a ▶ próba után az oldal tetején azonnal zöld pipa jelzi, hogy a parancs jó."
+   ],
+   "test": [
+    "Frissítés után megmaradt-e minden beállításod (rendszám, szolgáltató, kiszállás felismerése).",
+    "Hagyj egy javaslatot válasz nélkül, majd 6 perc után nézd meg: Előzmények, „Nem indultak is”. Megjelent a parkolóház-kérdés?",
+    "Beállítások › kiszállás-felismerés › Parancs: ▶ próba után visszatérve azonnal ott van a zöld pipa az oldal tetején?"
    ]
   }
  }
