@@ -21,6 +21,10 @@
    {
     "build": "263571659",
     "from": "2026-12-23T17:33:26Z"
+   },
+   {
+    "build": "263572028",
+    "from": "2026-12-23T21:02:41Z"
    }
   ],
   "Tesztelők": [
@@ -79,6 +83,19 @@
     "Hagyj egy javaslatot válasz nélkül, majd 6 perc után nézd meg: Előzmények, „Nem indultak is”. Megjelent a parkolóház-kérdés?",
     "Beállítások › kiszállás-felismerés › Parancs: ▶ próba után visszatérve azonnal ott van a zöld pipa az oldal tetején?",
     "Beállítások › Verzió: a buildszám stimmel, és rákoppintva megjelenik a változáslista?"
+   ]
+  },
+  "263572028": {
+   "changes": [
+    "Beállítási állapot egységesen: minden tétel mellett bogyó (üres, sárga, zöld, piros), alatta mi kell még.",
+    "Parancs-próba: a zöld doboz olvasható, és visszatéréskor magától a lap tetejére görget.",
+    "Előzmények: a Megtakarítás mellett ⓘ gomb, ami elmagyarázza, mi ez és hogyan számoljuk.",
+    "Rövid üzenetek az app saját színében, nem fehér sávban."
+   ],
+   "test": [
+    "Friss telepítés, Parancs: ▶ próba után a zöld doboz rögtön látszik, a Kiszállás felismerése sárga.",
+    "Ellenőrzés lépés: bogyók a dobozok bal oldalán középen, jelmagyarázat 2×2-ben.",
+    "Előzmények: a Megtakarítás melletti ⓘ megnyitja a magyarázatot."
    ]
   }
  }
