@@ -25,6 +25,10 @@
    {
     "build": "263572028",
     "from": "2026-12-23T21:02:41Z"
+   },
+   {
+    "build": "263580748",
+    "from": "2026-12-24T08:21:30Z"
    }
   ],
   "Tesztelők": [
@@ -96,6 +100,20 @@
     "Friss telepítés, Parancs: ▶ próba után a zöld doboz rögtön látszik, a Kiszállás felismerése sárga.",
     "Ellenőrzés lépés: bogyók a dobozok bal oldalán középen, jelmagyarázat 2×2-ben.",
     "Előzmények: a Megtakarítás melletti ⓘ megnyitja a magyarázatot."
+   ]
+  },
+  "263580748": {
+   "changes": [
+    "Hibaüzenetek az app saját ablakában, és nem tűnnek el maguktól, csak a Rendben gombra.",
+    "Parkolóház / magánterület után a sávon Kizárt helyek gomb, 8 másodpercig látszik.",
+    "Érvénytelen rendszám és „itt nem találtam zónát” a mező alatt jelenik meg.",
+    "SMS-kérdések („Nem küldted el az SMS-t”) az app ablakában, nem fehér rendszerablakban.",
+    "A Megtakarítás címkére koppintva is megnyílik a magyarázat; gombnevek az app színében."
+   ],
+   "test": [
+    "SMS-ablak bezárása küldés nélkül: a kérdés az app színes ablakában jön.",
+    "Autók › rendszám szerkesztése: hibás rendszámnál a mező alatt piros szöveg, az ablak nyitva marad.",
+    "Előzmények: a narancs Megtakarítás címkére koppintva megnyílik a magyarázat."
    ]
   }
  }
