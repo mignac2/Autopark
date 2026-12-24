@@ -144,11 +144,11 @@
   },
   "263581121": {
    "changes": [
-    "Ünnepnapokon (dec. 24–26., jan. 1. stb.) a csak munkanapokon fizetős zónákban nem javasol parkolásindítást.",
+    "Ünnepnapokon (dec. 24–26., jan. 1. stb.) a csak munkanapokon fizetős zónákat díjmentesnek veszi.",
     "Díjmentes ünnepnapon a következő fizetős időt az ünnep utáni első fizetős napra számolja."
    ],
    "test": [
-    "Parkolj ünnepnapon fizetős zónában: ne jöjjön indítási javaslat."
+    "Parkolj ünnepnapon fizetős zónában: csak egy csendes „Díjmentes idő” értesítés jöjjön, „Parkolsz?” ne."
    ]
   }
  }
