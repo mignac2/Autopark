@@ -33,6 +33,10 @@
    {
     "build": "263580859",
     "from": "2026-12-24T09:33:09Z"
+   },
+   {
+    "build": "263581121",
+    "from": "2026-12-24T11:26:46Z"
    }
   ],
   "Tesztelők": [
@@ -136,6 +140,15 @@
     "SMS-ablak bezárása küldés nélkül: a kérdés az app színes ablakában jön.",
     "Autók › rendszám szerkesztése: hibás rendszámnál a mező alatt piros szöveg, az ablak nyitva marad.",
     "Előzmények: a narancs Megtakarítás címkére koppintva megnyílik a magyarázat."
+   ]
+  },
+  "263581121": {
+   "changes": [
+    "Ünnepnapokon (dec. 24–26., jan. 1. stb.) a csak munkanapokon fizetős zónákban nem javasol parkolásindítást.",
+    "Díjmentes ünnepnapon a következő fizetős időt az ünnep utáni első fizetős napra számolja."
+   ],
+   "test": [
+    "Parkolj ünnepnapon fizetős zónában: ne jöjjön indítási javaslat."
    ]
   }
  }
