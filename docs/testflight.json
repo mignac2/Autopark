@@ -1,0 +1,161 @@
+{
+ "schema": 1,
+ "groups": {
+  "Ignac": [
+   {
+    "build": "263570851",
+    "from": "2026-12-23T12:55:27Z"
+   },
+   {
+    "build": "263571338",
+    "from": "2026-12-23T14:14:20Z"
+   },
+   {
+    "build": "263571541",
+    "from": "2026-12-23T16:01:32Z"
+   },
+   {
+    "build": "263571626",
+    "from": "2026-12-23T17:00:13Z"
+   },
+   {
+    "build": "263571659",
+    "from": "2026-12-23T17:33:26Z"
+   },
+   {
+    "build": "263572028",
+    "from": "2026-12-23T21:02:41Z"
+   },
+   {
+    "build": "263580748",
+    "from": "2026-12-24T08:21:30Z"
+   },
+   {
+    "build": "263580859",
+    "from": "2026-12-24T09:33:09Z"
+   },
+   {
+    "build": "263581121",
+    "from": "2026-12-24T11:26:46Z"
+   }
+  ],
+  "Tesztelők": [
+   {
+    "build": "263570851",
+    "from": "2026-12-23T12:55:27Z"
+   },
+   {
+    "build": "263580859",
+    "from": "2026-12-24T09:25:09Z"
+   }
+  ],
+  "Kulso": [
+   {
+    "build": "263581121",
+    "from": "2026-12-24T13:18:47Z"
+   }
+  ]
+ },
+ "notes": {
+  "263571338": {
+   "changes": [
+    "A Kezdőlapon kártya jelzi, ha új verzió érhető el, és azt is kiírja, mi változott.",
+    "Ha egy javaslatra nem reagáltál, az Előzményekben utólag megmondhatod, hogy parkolóház volt. Ott többé nem kérdez."
+   ],
+   "test": [
+    "Frissítés után megmaradt-e minden beállításod (rendszám, szolgáltató, kiszállás felismerése).",
+    "Hagyj egy javaslatot válasz nélkül, majd 6 perc után nézd meg: Előzmények, „Nem indultak is”. Megjelent a parkolóház-kérdés?"
+   ]
+  },
+  "263571541": {
+   "changes": [
+    "A Kezdőlapon kártya jelzi, ha új verzió érhető el, és azt is kiírja, mi változott.",
+    "Ha egy javaslatra nem reagáltál, az Előzményekben utólag megmondhatod, hogy parkolóház volt. Ott többé nem kérdez.",
+    "Parancs-útmutató iOS-verzió szerint, rajzzal; a ▶ próba után az oldal tetején azonnal zöld pipa jelzi, hogy a parancs jó."
+   ],
+   "test": [
+    "Frissítés után megmaradt-e minden beállításod (rendszám, szolgáltató, kiszállás felismerése).",
+    "Hagyj egy javaslatot válasz nélkül, majd 6 perc után nézd meg: Előzmények, „Nem indultak is”. Megjelent a parkolóház-kérdés?",
+    "Beállítások › kiszállás-felismerés › Parancs: ▶ próba után visszatérve azonnal ott van a zöld pipa az oldal tetején?"
+   ]
+  },
+  "263571626": {
+   "changes": [
+    "A Kezdőlapon kártya jelzi, ha új verzió érhető el, és azt is kiírja, mi változott.",
+    "Ha egy javaslatra nem reagáltál, az Előzményekben utólag megmondhatod, hogy parkolóház volt. Ott többé nem kérdez.",
+    "Parancs-útmutató iOS-verzió szerint, rajzzal; a ▶ próba után az oldal tetején azonnal zöld pipa jelzi, hogy a parancs jó.",
+    "Beállítások alján új „Verzió” sor: rákoppintva látod, mi változott ebben és a korábbi buildekben."
+   ],
+   "test": [
+    "Frissítés után megmaradt-e minden beállításod (rendszám, szolgáltató, kiszállás felismerése).",
+    "Hagyj egy javaslatot válasz nélkül, majd 6 perc után nézd meg: Előzmények, „Nem indultak is”. Megjelent a parkolóház-kérdés?",
+    "Beállítások › kiszállás-felismerés › Parancs: ▶ próba után visszatérve azonnal ott van a zöld pipa az oldal tetején?",
+    "Beállítások › Verzió: a buildszám stimmel, és rákoppintva megjelenik a változáslista?"
+   ]
+  },
+  "263571659": {
+   "changes": [
+    "A Kezdőlapon kártya jelzi, ha új verzió érhető el, és azt is kiírja, mi változott.",
+    "Ha egy javaslatra nem reagáltál, az Előzményekben utólag megmondhatod, hogy parkolóház volt. Ott többé nem kérdez.",
+    "Parancs-útmutató iOS-verzió szerint, rajzzal; a ▶ próba után az oldal tetején azonnal zöld pipa jelzi, hogy a parancs jó.",
+    "Beállítások alján új „Verzió” sor: rákoppintva látod, mi változott ebben és a korábbi buildekben."
+   ],
+   "test": [
+    "Frissítés után megmaradt-e minden beállításod (rendszám, szolgáltató, kiszállás felismerése).",
+    "Hagyj egy javaslatot válasz nélkül, majd 6 perc után nézd meg: Előzmények, „Nem indultak is”. Megjelent a parkolóház-kérdés?",
+    "Beállítások › kiszállás-felismerés › Parancs: ▶ próba után visszatérve azonnal ott van a zöld pipa az oldal tetején?",
+    "Beállítások › Verzió: a buildszám stimmel, és rákoppintva megjelenik a változáslista?"
+   ]
+  },
+  "263572028": {
+   "changes": [
+    "Beállítási állapot egységesen: minden tétel mellett bogyó (üres, sárga, zöld, piros), alatta mi kell még.",
+    "Parancs-próba: a zöld doboz olvasható, és visszatéréskor magától a lap tetejére görget.",
+    "Előzmények: a Megtakarítás mellett ⓘ gomb, ami elmagyarázza, mi ez és hogyan számoljuk.",
+    "Rövid üzenetek az app saját színében, nem fehér sávban."
+   ],
+   "test": [
+    "Friss telepítés, Parancs: ▶ próba után a zöld doboz rögtön látszik, a Kiszállás felismerése sárga.",
+    "Ellenőrzés lépés: bogyók a dobozok bal oldalán középen, jelmagyarázat 2×2-ben.",
+    "Előzmények: a Megtakarítás melletti ⓘ megnyitja a magyarázatot."
+   ]
+  },
+  "263580748": {
+   "changes": [
+    "Hibaüzenetek az app saját ablakában, és nem tűnnek el maguktól, csak a Rendben gombra.",
+    "Parkolóház / magánterület után a sávon Kizárt helyek gomb, 8 másodpercig látszik.",
+    "Érvénytelen rendszám és „itt nem találtam zónát” a mező alatt jelenik meg.",
+    "SMS-kérdések („Nem küldted el az SMS-t”) az app ablakában, nem fehér rendszerablakban.",
+    "A Megtakarítás címkére koppintva is megnyílik a magyarázat; gombnevek az app színében."
+   ],
+   "test": [
+    "SMS-ablak bezárása küldés nélkül: a kérdés az app színes ablakában jön.",
+    "Autók › rendszám szerkesztése: hibás rendszámnál a mező alatt piros szöveg, az ablak nyitva marad.",
+    "Előzmények: a narancs Megtakarítás címkére koppintva megnyílik a magyarázat."
+   ]
+  },
+  "263580859": {
+   "changes": [
+    "Hibaüzenetek az app saját ablakában, és nem tűnnek el maguktól, csak a Rendben gombra.",
+    "Parkolóház / magánterület után a sávon Kizárt helyek gomb, 8 másodpercig látszik.",
+    "Érvénytelen rendszám és „itt nem találtam zónát” a mező alatt jelenik meg.",
+    "SMS-kérdések („Nem küldted el az SMS-t”) az app ablakában, nem fehér rendszerablakban.",
+    "A Megtakarítás címkére koppintva is megnyílik a magyarázat; gombnevek az app színében."
+   ],
+   "test": [
+    "SMS-ablak bezárása küldés nélkül: a kérdés az app színes ablakában jön.",
+    "Autók › rendszám szerkesztése: hibás rendszámnál a mező alatt piros szöveg, az ablak nyitva marad.",
+    "Előzmények: a narancs Megtakarítás címkére koppintva megnyílik a magyarázat."
+   ]
+  },
+  "263581121": {
+   "changes": [
+    "Ünnepnapokon (dec. 24–26., jan. 1. stb.) a csak munkanapokon fizetős zónákat díjmentesnek veszi.",
+    "Díjmentes ünnepnapon a következő fizetős időt az ünnep utáni első fizetős napra számolja."
+   ],
+   "test": [
+    "Parkolj ünnepnapon fizetős zónában: csak egy csendes „Díjmentes idő” értesítés jöjjön, „Parkolsz?” ne."
+   ]
+  }
+ }
+}
