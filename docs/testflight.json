@@ -37,6 +37,10 @@
    {
     "build": "263581121",
     "from": "2026-12-24T11:26:46Z"
+   },
+   {
+    "build": "263612018",
+    "from": "2026-12-27T20:33:09Z"
    }
   ],
   "Tesztelők": [
@@ -155,6 +159,19 @@
    ],
    "test": [
     "Parkolj ünnepnapon fizetős zónában: csak egy csendes „Díjmentes idő” értesítés jöjjön, „Parkolsz?” ne."
+   ]
+  },
+  "263612018": {
+   "changes": [
+    "Parancs mód: elég egyetlen lépés, és zárolt telefonnal is szól kiszálláskor. Aki régi Parancsot használ, cserélje le (Kiszállás felismerése).",
+    "Beszálláskor már nem fut le tévesen, és egy kiszállásról csak egyszer szól.",
+    "Új STOP-Parancs: visszaszálláskor szól, ha még fut a parkolásod (Beállítások › Kiszállás felismerése).",
+    "Rövidebb szövegek és képes útmutató a beállításban.",
+    "Díjmentes időben a napot is kiírja, pl. „hétfőn 8:00-tól fizetős”."
+   ],
+   "test": [
+    "Parancs módban állítsd be újra a Parancsot a képes útmutatóval, majd szállj ki zárolt telefonnal: jöjjön javaslat a zónával.",
+    "Futó parkolásnál ülj vissza zárolt telefonnal: jöjjön STOP-javaslat. Parkolás nélkül ne jöjjön semmi."
    ]
   }
  }
