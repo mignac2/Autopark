@@ -41,6 +41,10 @@
    {
     "build": "263612018",
     "from": "2026-12-27T20:33:09Z"
+   },
+   {
+    "build": "263621206",
+    "from": "2026-12-28T12:09:46Z"
    }
   ],
   "Tesztelők": [
@@ -171,6 +175,19 @@
    ],
    "test": [
     "Parancs módban állítsd be újra a Parancsot a képes útmutatóval, majd szállj ki zárolt telefonnal: jöjjön javaslat a zónával.",
+    "Futó parkolásnál ülj vissza zárolt telefonnal: jöjjön STOP-javaslat. Parkolás nélkül ne jöjjön semmi."
+   ]
+  },
+  "263621206": {
+   "changes": [
+    "Parancs mód: elég egyetlen lépés, és zárolt telefonnal is szól kiszálláskor. Ha a régi Parancsot használod, a Kezdőlap jelzi, hogy cseréld le.",
+    "Beszálláskor már nem fut le tévesen, és egy kiszállásról csak egyszer szól.",
+    "Új STOP-Parancs: visszaszálláskor szól, ha még fut a parkolásod. A beállítását a Kezdőlap ajánlja fel.",
+    "Rövidebb szövegek és képes útmutató a beállításban.",
+    "Díjmentes időben a napot is kiírja, pl. „hétfőn 8:00-tól fizetős”."
+   ],
+   "test": [
+    "Ha a Kezdőlap a Parancs cseréjét kéri, állítsd be a képes útmutatóval, majd szállj ki zárolt telefonnal: jöjjön javaslat a zónával.",
     "Futó parkolásnál ülj vissza zárolt telefonnal: jöjjön STOP-javaslat. Parkolás nélkül ne jöjjön semmi."
    ]
   }
